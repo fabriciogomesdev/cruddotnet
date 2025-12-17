@@ -1,0 +1,6 @@
+@Crud_Dotnet_Estudo_HostAddress = http://localhost:5114
+
+GET {{Crud_Dotnet_Estudo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
